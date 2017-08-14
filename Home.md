@@ -11,5 +11,5 @@ EXAMPLE:
 ```
 MyUsernameIsThis/ThisIsMyPassword
 SecondAccount/SecondPassword
-ThirdAcc/ThirdPass
+ThirdAcc/ThirdPass/PROXY_IP/PROXY_PORT
 ```
